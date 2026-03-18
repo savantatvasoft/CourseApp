@@ -13,7 +13,7 @@
         <!--Featured-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="FeaturedViewController" customModule="CourseApp" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="FeaturedViewController" id="BYZ-38-t0r" customClass="FeaturedViewController" customModule="CourseApp" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -22,7 +22,7 @@
                                 <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                                 <subviews>
                                     <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="bottomRight" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Background01" translatesAutoresizingMaskIntoConstraints="NO" id="GOe-Rh-6Vb">
-                                        <rect key="frame" x="0.0" y="16" width="393" height="464.66666666666669"/>
+                                        <rect key="frame" x="0.0" y="-224" width="393" height="464.66666666666669"/>
                                     </imageView>
                                     <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="X7T-wj-ass" customClass="CustomView" customModule="CourseApp" customModuleProvider="target">
                                         <rect key="frame" x="16" y="20" width="361" height="362.33333333333331"/>
@@ -30,7 +30,7 @@
                                             <visualEffectView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Ubs-fK-n9N" customClass="CustomBlurView" customModule="CourseApp" customModuleProvider="target">
                                                 <rect key="frame" x="0.0" y="0.0" width="361" height="362.33333333333331"/>
                                                 <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="CfE-Pq-pe7">
-                                                    <rect key="frame" x="0.0" y="0.0" width="361" height="362.33333333333331"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="361" height="362"/>
                                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                     <subviews>
                                                         <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Illustration 2" translatesAutoresizingMaskIntoConstraints="NO" id="dXf-FR-oQB">
@@ -39,7 +39,7 @@
                                                         <visualEffectView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ZGV-Dt-4v0">
                                                             <rect key="frame" x="0.0" y="217" width="361" height="145.33333333333337"/>
                                                             <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="Aax-ft-92J">
-                                                                <rect key="frame" x="0.0" y="0.0" width="361" height="145.33333333333337"/>
+                                                                <rect key="frame" x="0.0" y="0.0" width="361" height="145"/>
                                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                                 <subviews>
                                                                     <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="AI Coaches 2026" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ODK-E6-loT">
@@ -307,6 +307,7 @@
                                     <constraint firstItem="X7T-wj-ass" firstAttribute="top" secondItem="4UG-lz-7fq" secondAttribute="top" constant="20" id="Lav-rF-Ffl"/>
                                     <constraint firstItem="GOe-Rh-6Vb" firstAttribute="top" secondItem="XxP-sE-tQa" secondAttribute="top" id="PdU-Fa-ZnH"/>
                                     <constraint firstItem="fgg-Ge-ZP5" firstAttribute="top" secondItem="t65-1c-FFW" secondAttribute="bottom" constant="16" id="QLN-Zg-FMH"/>
+                                    <constraint firstItem="XxP-sE-tQa" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="t65-1c-FFW" secondAttribute="trailing" symbolic="YES" id="RKN-pV-fAc"/>
                                     <constraint firstItem="t65-1c-FFW" firstAttribute="top" secondItem="X7T-wj-ass" secondAttribute="bottom" constant="40" id="S6P-Ie-pJq"/>
                                     <constraint firstItem="XxP-sE-tQa" firstAttribute="trailing" secondItem="fgg-Ge-ZP5" secondAttribute="trailing" constant="16" id="gPz-M6-DsG"/>
                                     <constraint firstItem="X7T-wj-ass" firstAttribute="centerX" secondItem="VVM-Q4-tXT" secondAttribute="centerX" id="hhz-dc-fvG"/>
@@ -416,6 +417,7 @@
                 <tabBarController automaticallyAdjustsScrollViewInsets="NO" id="qVt-tM-5ck" sceneMemberID="viewController">
                     <toolbarItems/>
                     <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="8cD-dJ-ngG">
+                        <rect key="frame" x="0.0" y="0.0" width="1000" height="1000"/>
                         <autoresizingMask key="autoresizingMask"/>
                         <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                         <color key="tintColor" name="TabBarTint"/>
@@ -457,10 +459,10 @@
             <color red="0.38400000333786011" green="0.20399999618530273" blue="0.83499997854232788" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
         </namedColor>
         <systemColor name="secondaryLabelColor">
-            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
         <systemColor name="systemIndigoColor">
-            <color red="0.38039215686274508" green="0.33333333333333331" blue="0.96078431372549022" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <color red="0.34509803919999998" green="0.33725490200000002" blue="0.83921568629999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
     </resources>
 </document>

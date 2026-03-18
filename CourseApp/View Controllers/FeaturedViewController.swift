@@ -18,10 +18,8 @@ class FeaturedViewController: UIViewController {
 
         handbooksCollectionView.delegate = self
         handbooksCollectionView.dataSource = self
-
     }
 }
-
 
 
 extension FeaturedViewController : UICollectionViewDelegate, UICollectionViewDataSource {
